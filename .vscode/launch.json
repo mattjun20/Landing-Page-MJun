@@ -9,7 +9,7 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open Index.html",
-            "file": "c:\\Users\\2020m\\Downloads\\codeVS\\MatJunWeb\\Index.html"
+            "file": "c:\\Users\\2020m\\Downloads\\codeVS\\mathew-jun-landing-page\\Index.html"
         }
     ]
 }
